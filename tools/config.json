@@ -1,0 +1,33 @@
+{
+ "n": 6057,
+ "name": "Urban Trees & Green Organizer",
+ "function": "Registry of pruning, planting and fallen trees",
+ "palette": "#facc15",
+ "layout": "split",
+ "port": 60570,
+ "defaults": [
+  48.0,
+  12.0,
+  3.0,
+  8.0
+ ],
+ "result": [
+  36,
+  4.5,
+  36.0,
+  25.0
+ ],
+ "inputs": [
+  "Tree events to register",
+  "Already registered",
+  "Events per week",
+  "Weeks of registry"
+ ],
+ "outputs": [
+  "Still to register",
+  "Needed per week",
+  "Projected registered",
+  "Registry progress (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 100 V56 M34 56 q-14-4-12-20 M34 66 q16-2 16-18\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M78 100 V70 M78 70 l-12-14 M78 70 l14-18 M62 100 h34\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"24\" cy=\"28\" r=\"7\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"4\"/><circle cx=\"54\" cy=\"40\" r=\"7\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"4\"/></svg>"
+}
