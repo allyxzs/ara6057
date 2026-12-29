@@ -1,0 +1,10 @@
+name: ara6057
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Urban Trees & Green Organizer — registry of pruning, planting and fallen trees (ARA 6057, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6057:
+    main: src/main.cr
